@@ -1,1 +1,1 @@
-Welcome to the Javascript wiki!
+https://cdnjs.com/
